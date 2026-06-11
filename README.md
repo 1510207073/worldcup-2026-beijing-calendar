@@ -2,13 +2,19 @@
 
 This repository hosts an iCalendar file for the 2026 FIFA World Cup schedule in Beijing time.
 
-Subscription URL after publishing to GitHub:
+Subscription URL:
 
 ```text
-https://raw.githubusercontent.com/<owner>/<repo>/main/worldcup_2026_beijing_calendar.ics
+https://cdn.jsdelivr.net/gh/1510207073/worldcup-2026-beijing-calendar@main/worldcup_2026_beijing_calendar.ics
 ```
 
 Apple Calendar also accepts the same URL through **File > New Calendar Subscription**.
+
+Raw GitHub URL:
+
+```text
+https://raw.githubusercontent.com/1510207073/worldcup-2026-beijing-calendar/main/worldcup_2026_beijing_calendar.ics
+```
 
 Source data:
 
