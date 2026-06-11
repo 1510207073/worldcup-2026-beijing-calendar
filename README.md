@@ -5,7 +5,7 @@ This repository hosts an iCalendar file for the 2026 FIFA World Cup schedule in 
 Subscription URL:
 
 ```text
-https://cdn.jsdelivr.net/gh/1510207073/worldcup-2026-beijing-calendar@main/worldcup_2026_beijing_calendar.ics
+https://cdn.jsdelivr.net/gh/1510207073/worldcup-2026-beijing-calendar/worldcup_2026_beijing_calendar.ics
 ```
 
 Apple Calendar also accepts the same URL through **File > New Calendar Subscription**.
